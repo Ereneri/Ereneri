@@ -6,7 +6,8 @@
 <!-- - 📚 I’m currently studying **Database Systems, Artificial Intelligence, and Operating Systems** -->
 💼 I'm an **Software Engineer** at _The Bernard Group_\
 📚 Bachelor Of Science in Computer Science from the University of Minnesota, CSE\
-🔭 I’m currently working on an energy drink social media platform\
+✏️ Pursuing a Master of Computer Science from the University of Illinois Urbana-Champaign\
+🔭 I’m currently working on an energy drink social media platform, check it out @ [caffein8.io](caffein8.io)
 <!-- 🌱 I’m currently learning full-stack web development with a focus on Java, React, and AWS\  -->
 📌 I'm currently located in Minneapolis, Minnesota
 
